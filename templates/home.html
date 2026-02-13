@@ -1,0 +1,29 @@
+<html>
+<body>
+<h2>AI Email & Cover Letter Generator</h2>
+
+<form action="/generate" method="post">
+
+<input type="text" name="job_url" placeholder="Job URL" required/>
+<input type="text" name="skills" placeholder="Your skills (comma separated)" required/>
+
+<select name="tone">
+<option>Professional</option>
+<option>Friendly</option>
+<option>Confident</option>
+<option>Formal</option>
+</select>
+
+<select name="length">
+<option value="small">Small</option>
+<option value="medium">Medium</option>
+<option value="large">Large</option>
+<option value="cover">Cover Letter</option>
+</select>
+
+<button type="submit">Generate</button>
+
+</form>
+
+</body>
+</html>
